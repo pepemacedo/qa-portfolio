@@ -13,6 +13,7 @@ Portfólio de projetos de prática em qualidade de software: testes automatizado
 | Projeto | Descrição | Ferramentas |
 |---|---|---|
 | [fork-community-qa](https://github.com/pepemacedo/fork-community-qa) | Estudo de Cypress: testes automatizados do fluxo de acesso da central da comunidade Fork | Cypress, JavaScript |
+| [hub-de-leitura-teste-ui](https://github.com/pepemacedo/hub-de-leitura-teste-ui) | Testes de UI com Cypress do formulário de Contato do Hub de Leitura (EBAC): cenário de sucesso e cenários negativos de campos obrigatórios | Cypress, JavaScript |
 | [ebac-course](ebac-course/) | Cenários em Gherkin do curso de Qualidade de Software (EBAC): login, cadastro e configuração de produto | Gherkin (BDD) |
 
 ---
