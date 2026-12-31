@@ -1,3 +1,5 @@
+<a href="https://pepemacedo.github.io"><picture><source media="(max-width: 600px)" srcset="assets/capa-celular.webp"><img src="assets/capa.webp" width="100%" alt="Capa do projeto qa-portfolio, com link para o meu portfólio"></picture></a>
+
 # QA Portfolio | Pedro Macedo
 
 Portfólio de projetos de prática em qualidade de software: testes automatizados, cenários em BDD e documentação de testes.
